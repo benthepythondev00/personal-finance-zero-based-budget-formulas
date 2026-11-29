@@ -1,0 +1,15 @@
+bucket,category,planned_monthly_usd,actual_monthly_usd,variance_formula_hint
+Income,Primary Take-Home Pay,6200,6200,=D2-C2
+Needs,Housing (Rent/Mortgage),1850,1850,=C3-D3
+Needs,Groceries & Household,650,620,=C4-D4
+Needs,Utilities & Internet,260,255,=C5-D5
+Needs,Transportation & Fuel,320,310,=C6-D6
+Needs,Insurance & Healthcare,290,290,=C7-D7
+Wants,Dining & Coffee,300,340,=C8-D8
+Wants,Subscriptions & Streaming,85,85,=C9-D9
+Wants,Personal & Entertainment,245,210,=C10-D10
+Sinking_Fund,Car Maintenance & Tires,150,150,=C11-D11
+Sinking_Fund,Annual Travel & Holidays,250,250,=C12-D12
+Savings_Debt,Emergency Fund Transfer,500,500,=C13-D13
+Savings_Debt,Retirement (Roth IRA / 401k),800,800,=C14-D14
+Savings_Debt,Extra Debt Snowball/Avalanche,500,500,=C15-D15
