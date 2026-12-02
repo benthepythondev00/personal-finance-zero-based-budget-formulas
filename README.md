@@ -2,7 +2,7 @@
 
 An open-source, macro-free Excel & Google Sheets formula reference for **zero-based monthly budgeting**, **debt snowball vs avalanche rollover schedules**, **sinking funds**, and **net-worth tracking**—built for people who want offline ownership without $100+/yr bank-linked subscription apps.
 
-> **Ready-to-Use 13,168-Formula Suite:** Download the complete 8-tab Excel & Google Sheets system (pre-filled demo + clean blank starter, 25-debt rollover engine, 15-min quick-start PDF, and Notion companion) at **[ClearLedger 2027](https://ledger.heldandtold.com)** ($39 one-time).
+> **Ready-to-Use 6,354-Formula Suite:** Download the complete 8-tab Excel & Google Sheets system (6,354 verified formulas, pre-filled demo + clean blank starter, 25-debt rollover engine, and 15-min quick-start PDF) at **[ClearLedger 2027](https://ledger.heldandtold.com)** ($29 Core or $43 Complete Bundle, one-time).
 >
 > **Comparing spreadsheets vs YNAB & Monarch Money?** Read the side-by-side breakdown: **[ClearLedger 2027 vs YNAB & Monarch Money](https://ledger.heldandtold.com/vs/ynab-monarch-money-budget-spreadsheet-alternative)**.
 
@@ -101,6 +101,6 @@ See [`sample-budget-template.csv`](./sample-budget-template.csv) for a clean sta
 
 ## Links & Resources
 
-- **ClearLedger 2027 (13,168-Formula Excel + Google Sheets Suite, $39 One-Time):** [https://ledger.heldandtold.com](https://ledger.heldandtold.com)
+- **ClearLedger 2027 (6,354 Verified Formulas Excel + Google Sheets Suite, $29 Core / $43 Complete Bundle):** [https://ledger.heldandtold.com](https://ledger.heldandtold.com)
 - **Comparison (ClearLedger vs YNAB & Monarch Money):** [https://ledger.heldandtold.com/vs/ynab-monarch-money-budget-spreadsheet-alternative](https://ledger.heldandtold.com/vs/ynab-monarch-money-budget-spreadsheet-alternative)
 - **License:** MIT
